@@ -225,3 +225,5 @@ html[dir="rtl"] .label{letter-spacing:0;text-transform:none;font-size:.84rem}
   .feature__media{margin-inline:-16px}
   .feature__media .shot{border-radius:14px}
 }
+.hero__caption{max-width:100%;margin-inline:auto;white-space:normal;overflow-wrap:break-word;text-wrap:balance;padding-inline:10px}
+@media (max-width:720px){.hero__caption{font-size:.78rem}}
