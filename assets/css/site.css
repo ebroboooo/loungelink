@@ -219,3 +219,9 @@ html[dir="rtl"] .label{letter-spacing:0;text-transform:none;font-size:.84rem}
 /* screenshot links */
 .shot__link{display:block}
 .shot__link:hover img{opacity:.97;transition:opacity .2s ease}
+
+/* mobile: let screenshots breathe edge to edge */
+@media (max-width:720px){
+  .feature__media{margin-inline:-16px}
+  .feature__media .shot{border-radius:14px}
+}
