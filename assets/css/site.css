@@ -144,7 +144,8 @@ html[dir="rtl"] .label{letter-spacing:0;text-transform:none;font-size:.84rem}
 .plan--featured{border-color:rgba(91,61,245,.45);box-shadow:0 2px 6px rgba(23,20,15,.05),0 30px 60px -40px rgba(91,61,245,.55);background:var(--surface)}
 .plan__badge{align-self:flex-start;font-size:.74rem;font-weight:700;color:#fff;background:var(--violet);border-radius:999px;padding:4px 11px;margin-bottom:16px}
 .plan h3{font-size:1.1rem}
-.plan__price{display:flex;align-items:baseline;gap:8px;margin:16px 0 6px}
+.plan__price{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:16px 0 6px}
+.plan__price b{white-space:nowrap}
 .plan__price b{font-size:2.1rem;letter-spacing:-.02em}
 .plan__price span{color:var(--muted-2);font-size:.9rem}
 .plan__sub{color:var(--muted);font-size:.88rem;min-height:44px}
